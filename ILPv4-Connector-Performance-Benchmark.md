@@ -1,5 +1,5 @@
-# ILPv4 Connector Performance Benchmark Overview
-This page outlines a benchmarking suite for ILPv4 Connector implementations. This benchmark seeks to quantify various performance metrics including latency and throughput. 
+# Overview
+This page defines a benchmarking suite for ILPv4 Connector implementations. This benchmark seeks to quantify various performance metrics including latency and throughput. 
 
 The benchmark standardizes sender/receiver nodes, inbound/outbound Link types, and various other attributes in order to arrive at a collection of standardized test measurements that can be used to compare the performance of various ILPv4 Connector implementations.
 
