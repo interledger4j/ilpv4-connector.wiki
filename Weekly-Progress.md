@@ -1,7 +1,7 @@
-#Overview
+# Overview
 This page details weekly progress on this implementation. While we currently group tasks on weekly basis, the overall implementation has a different release cadence. To view this project's releases, see [here](https://java-router.ilpv4.dev/undefined/changelog).
 
-# Weekly Status Reports
+# Status Reports
 
 ## 08/23/2019
 This week was focused on Settlement Engine integration and configuring the Connector in the Xpring Testnet.
