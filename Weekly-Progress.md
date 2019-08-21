@@ -11,7 +11,7 @@ This week was focused on Settlement Engine integration and configuring the Conne
 * **Status Updates**: A new plan for external status updates has been created. This involves the following:
   * This page: Weekly updates will be posted here containing an english-language summary of weekly accomplishments. 
   * Weekly Milestone pages will contain a collection of Github issues that have been completed during the week (see [08/23/2019](https://github.com/sappenin/java-ilpv4-connector/milestone/1?closed=1) for this week's list).
-  * A link to this page will be published in various places every Friday evening (e.g., Quilt Mailing List, [Java ILP Slack](https://communityinviter.com/apps/interledger/interledger-working-groups-slack) channel, etc.
+  * A link to this page will be published in various places every Friday evening (e.g., [Quilt Mailing List](https://lists.hyperledger.org/g/quilt/topics), [Java ILP Slack](https://communityinviter.com/apps/interledger/interledger-working-groups-slack) channel, etc.
 
 # Useful Links
 * **Project Documentation** contains formal documentation for the Connector, targeted at Connector users and operators.
