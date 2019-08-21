@@ -9,7 +9,7 @@ This week was focused on Settlement Engine integration and configuring the Conne
 * **Settlement**: Completed nearly all tasks in the [Settlement Engine project](https://github.com/sappenin/java-ilpv4-connector/projects/5). We are now waiting for the [RFC to become finalized](https://github.com/interledger/rfcs/pull/536) to finish minor tasks related to account updates.
 * **Xpring TestNet**: The Xpring Testnet (dashboard: https://xpring.tech/) now has two Java Connectors operational and peered with each other.
 * **Status Updates**: A new plan for external status updates has been created. This involves the following:
-  * This page: Weekly updates will be posted here will contain an english-language summary of weekly accomplishments. 
+  * This page: Weekly updates will be posted here containing an english-language summary of weekly accomplishments. 
   * Weekly Milestone pages will contain a collection of Github issues that have been completed during the week (see [08/23/2019](https://github.com/sappenin/java-ilpv4-connector/milestone/1?closed=1) for this week's list).
   * A link to this page will be published in various places every Friday evening (e.g., Quilt Mailing List, [Java ILP Slack](https://communityinviter.com/apps/interledger/interledger-working-groups-slack) channel, etc.
 
