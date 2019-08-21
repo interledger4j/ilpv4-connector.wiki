@@ -3,7 +3,7 @@ This page is a centralized location to view weekly progress on this implementati
 
 # Status Reports
 
-## 08/23/2019 ([Discrete Tasks[https://github.com/sappenin/java-ilpv4-connector/milestone/1?closed=1])
+## 08/23/2019 ([Discrete Tasks](https://github.com/sappenin/java-ilpv4-connector/milestone/1?closed=1))
 This week was focused on Settlement Engine integration and configuring the Connector in the Xpring Testnet.
 
 * **Settlement**: Completed nearly all tasks in the [Settlement Engine project](https://github.com/sappenin/java-ilpv4-connector/projects/5). We are now waiting for the [RFC to become finalized](https://github.com/interledger/rfcs/pull/536) to finish minor tasks related to account updates.
@@ -22,5 +22,5 @@ This week was focused on Settlement Engine integration and configuring the Conne
   * **Link**: https://github.com/sappenin/java-ilpv4-connector/projects
 * **Github Milestones** track time-based goals for the team, typically on a weekly basis.
   * **Link**:https://github.com/sappenin/java-ilpv4-connector/milestones
-* * **Github Issues** track discrete tasks related to the Connector. 
+* **Github Issues** track discrete tasks related to the Connector. 
   * **Link**: https://github.com/sappenin/java-ilpv4-connector/issues
