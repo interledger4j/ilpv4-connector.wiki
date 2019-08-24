@@ -3,9 +3,10 @@ This page shows weekly progress on the Interledger Java Connector. It contains h
 
 # Status Reports
 
-## 08/23/2019 ([Discrete Tasks](https://github.com/sappenin/java-ilpv4-connector/milestone/1?closed=1))
-This week was focused on Settlement Engine integration and configuring the Connector in the Xpring Testnet.
+## 08/23/2019 ([This Week's Tasks](https://github.com/sappenin/java-ilpv4-connector/milestone/1?closed=1))
+This week was focused on Settlement Engine integration and configuring the Connector in the Xpring Testnet. For a list of all tasks and PRs, see [This Week's Tasks](https://github.com/sappenin/java-ilpv4-connector/milestone/1?closed=1)
 
+### Summary
 * **Settlement**: Completed nearly all tasks in the [Settlement Engine project](https://github.com/sappenin/java-ilpv4-connector/projects/5). We are now waiting for the [RFC to become finalized](https://github.com/interledger/rfcs/pull/536) to finish minor tasks related to account updates.
 * **Xpring TestNet**: The Xpring Testnet (dashboard: https://xpring.tech/) now has two Java Connectors operational and peered with each other.
 * **Documentation Improvements**: New tutorials added for installing and peering the Java Connector. See [here](https://java-connector.ilpv4.dev/tutorials/install-the-connector-debian).
