@@ -1,5 +1,5 @@
 # Overview
-This page is a centralized location to view weekly progress on this implementation, as well as find more granular information about the project. At a high-level, this page will contain a weekly summary of activity, including links to more granular issue trackers for each week. 
+This page shows weekly progress on the Interledger Java Connector. It contains high-level summaries, with additional links to more fine-grained information about the project and weekly accomplishment.
 
 # Status Reports
 
@@ -8,8 +8,10 @@ This week was focused on Settlement Engine integration and configuring the Conne
 
 * **Settlement**: Completed nearly all tasks in the [Settlement Engine project](https://github.com/sappenin/java-ilpv4-connector/projects/5). We are now waiting for the [RFC to become finalized](https://github.com/interledger/rfcs/pull/536) to finish minor tasks related to account updates.
 * **Xpring TestNet**: The Xpring Testnet (dashboard: https://xpring.tech/) now has two Java Connectors operational and peered with each other.
-* **Status Updates**: A new plan for external status updates has been created. This involves the following:
-  * This page: Weekly updates will be posted here containing an english-language summary of weekly accomplishments. 
+* **Documentation Improvements**: New tutorials added for installing and peering the Java Connector. See [here](https://java-connector.ilpv4.dev/tutorials/install-the-connector-debian).
+* **Project Cleanup**: Many cleanup and performance tasks have been completed to improve the overall product and reduce technical debt. See list [here](https://github.com/sappenin/java-ilpv4-connector/milestone/1?closed=1).
+* **New Status Update Cadence**: A new plan for external status updates has been created. This involves the following:
+  * This page: Weekly updates will be posted here containing an english-language summary of weekly accomplishments.
   * Weekly Milestone pages will contain a collection of Github issues that have been completed during the week (see [08/23/2019](https://github.com/sappenin/java-ilpv4-connector/milestone/1?closed=1) for this week's list).
   * A link to this page will be published in various places every Friday evening (e.g., [Quilt Mailing List](https://lists.hyperledger.org/g/quilt/topics), [Java ILP Slack](https://communityinviter.com/apps/interledger/interledger-working-groups-slack) channel, etc.
 
